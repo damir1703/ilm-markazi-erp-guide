@@ -20,4 +20,4 @@
 cd _src && python3 build.py ..
 ```
 
-Ветка `docs/erp-guide` — сиротская (orphan), к коду ERP отношения не имеет.
+Сайт: https://damir1703.github.io/ilm-markazi-erp-guide/ (репозиторий `ilm-markazi-erp-guide`, ветка `main`). Та же копия лежит в ветке `docs/erp-guide` основного репозитория. Это сиротская ветка, к коду ERP отношения не имеет.
