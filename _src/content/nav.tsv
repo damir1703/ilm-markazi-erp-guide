@@ -1,0 +1,138 @@
+lavender | Лаванда | Lavanda |  | 
+ilm | Ilm Markazi — голубой | Ilm Markazi — ko\'k |  | 
+mint | Мята | Yalpiz |  | 
+peach | Персик | Shaftoli |  | 
+plain | Нейтральный | Neytral |  | 
+v15 | Dashboard V15 (текущий) | Dashboard V15 (hozirgi) |  | 
+brand | Фирменный Ilm Markazi | Ilm Markazi brend uslubi |  | 
+office | Светлый офис — белые карточки, синий акцент | Yorug' ofis — oq kartalar, ko'k aksent |  | 
+tiles | Плитки — серые плитки, белые карточки, сменный акцент | Plitkalar — kulrang plitkalar, oq kartalar, almashadigan aksent |  | 
+blue | Фирменный синий | Brend ko'k |  | 
+orange | Оранжевый | To'q sariq |  | 
+violet | Фиолетовый | Binafsha |  | 
+sum | Сводка | Xulosa |  | 
+month | Сводка | Xulosa |  | 
+ceo | Пульт CEO | CEO pulti |  | 
+erp | ERP: путь к 12.12 | ERP: 12.12 gacha yo'l | Сколько осталось до форума: общий прогресс, проекты, Гант, календарь и темп | Forumgacha qancha qoldi: umumiy progress, loyihalar, Gant, kalendar va temp
+erp_map | Карта ERP | ERP xaritasi | Что есть в ERP крупных компаний и что есть у нас — пробелы связаны с планом | Yirik kompaniyalar ERP'sida nima bor va bizda nima bor — bo'shliqlar rejaga bog'langan
+erp_db | База ERP | ERP bazasi | Все данные школы в своей базе: таблицы, синхронизация, проверки целостности | Barcha ma'lumotlar bitta bazada: jadvallar, sinxronlash, tekshiruvlar
+forum_demo | Демо для форума | Forum demosi | Сценарий для сцены: от лида до пульта CEO | Sahna uchun ssenariy: liddan to'lovgacha
+leads_direct | Лиды напрямую | Lidlar ERP ga | Формы Meta сразу в ERP и сверка 1:1 с amoCRM | Meta formalari ERP ga, amoCRM bilan 1:1 solishtirish
+services | Внешние сервисы | Tashqi xizmatlar | Meta, amoCRM, Sipuni, Telegram, SMS: что работает и что отвалилось | Meta, amoCRM, Sipuni, Telegram, SMS: nima ishlayapti va nima to'xtagan
+audit | Журнал действий | Harakatlar jurnali | Кто, когда и что изменил в ERP | ERP'da kim, qachon va nimani o'zgartirdi
+ceo | План и метрики | Reja va metrikalar | План на ноябрь–декабрь: цели, задачи, ответственные и живые метрики | Noyabr–dekabr uchun 60 kunlik reja: maqsadlar, vazifalar, mas'ullar va jonli ko'rsatkichlar
+ceo_talks | Разборы с CEO | CEO bilan suhbatlar | Вопросы и ответы: финансы, рентабельность, расходы, план роста | Savollar va javoblar: moliya, rentabellik, xarajatlar, o'sish rejasi
+mk | Маркетинг | Marketing |  | 
+mk_sum | Сводка маркетинга | Marketing xulosasi | Цифры месяца, воронка источников, бесплатный курс и цена оплаты — на одной странице | Oy raqamlari, manbalar voronkasi, bepul kurs va to'lov narxi — bitta sahifada
+mk_channels | Каналы | Kanallar | Лиды, продажи и выручка по источникам | Lidlar, sotuvlar va tushum manbalar bo'yicha
+mk_meta | Реклама Meta | Meta reklamasi | Кампании, креативы и атрибуция продаж | Kampaniyalar, kreativlar va atributsiya
+mk_creatives | Креативы: цена оплаты | Kreativlar: to'lov narxi | Какая реклама реально приносит деньги: сколько стоит одна оплата | Qaysi reklama haqiqatan pul olib keladi: bitta to'lov necha dollar
+mk_quality | Качество лидов | Lid sifati | Живые лиды и мусор, причины отказов | Tirik va brak lidlar, rad sabablari
+mk_cohorts | Когорты и окупаемость | Kogortalar va qoplanish | По неделе прихода лида: сколько заплатили и почём обошлась оплата | Lid kelgan hafta bo'yicha: necha kishi to'ladi va to'lov narxi
+tgads | Telegram Ads | Telegram Ads | Telegram Ads → бот курса: воронка по меткам | Telegram Ads → kurs boti: teglar bo'yicha voronka
+aksiya | Акция | Aksiya | Акция «Standart narxida — Premium»: реклама, сделки AMO, оплаты | «Standart narxida — Premium»: reklama, AMO, to'lovlar
+bepul | Бесплатный курс | Bepul kurs | Воронка бесплатного курса и база учеников | Bepul kurs voronkasi va o'quvchilar bazasi
+sl | Продажи | Sotuvlar |  | 
+sl_sum | Сводка продаж | Sotuv xulosasi | Цифры месяца, выручка по дням, менеджеры и скорость обработки — на одной странице | Oy raqamlari, kunlik tushum, menejerlar va ishlov tezligi — bitta sahifada
+crm | CRM (тест) | CRM (test) | Рабочее место менеджеров: воронка, сделки, задачи, рейтинг и челленджи | Menejerlar ish joyi: voronka, bitimlar, vazifalar, reyting va challenjlar
+sales_plan | План / факт | Reja / fakt | Все метрики к плану и РНП по дням | Barcha ko'rsatkichlar rejaga nisbatan va kunlik RNP
+sales_forecast | Прогноз | Prognoz | Прогноз на конец месяца, декады, гонка с планом | Oy oxiriga prognoz, dekadalar, reja bilan poyga
+sales_managers | Менеджеры | Menejerlar | Рейтинг, команды, конверсия | Reyting, jamoalar, konversiya
+sales_mgr_card | Карточка менеджера | Menejer kartasi | Один менеджер за все месяцы: продажи, выручка, лиды, конверсия, место в отделе | Bitta menejer barcha oylar bo'yicha: sotuv, tushum, lid, konversiya, o'rni
+sales_mgr_hist | Менеджеры по месяцам | Menejerlar oylar bo\'yicha | Конверсия выданных лидов у каждого менеджера — с мая | Har bir menejerga berilgan liddan sotuv — may oyidan
+sales_speed | Скорость обработки | Ishlov tezligi | Первое касание лида и лиды без звонка | Lidga birinchi tegish va qo'ng'iroqsiz lidlar
+sales_hours | Дни и часы | Kunlar va soatlar | Когда приходят лиды и продажи | Qachon lid va sotuv keladi
+wa_agent | WhatsApp AI-менеджер | WhatsApp AI-menejer | ИИ-менеджер в WhatsApp: диалоги, записи на звонок и переписки | AI-menejer WhatsApp'da: suhbatlar, qo'ng'iroqqa yozilganlar va yozishmalar
+taqsim | Taqsimlovchi | Taqsimlovchi | Раздача лидов менеджерам: как работает сегодня | Lidlarni menejerlarga taqsimlash — bugun
+sales_mix | Структура продаж | Sotuvlar tarkibi | Тарифы, вид цены, способы оплаты, рассрочка и продления — из таблицы отдела продаж | Tariflar, narx turi, to'lov usullari, muddatli to'lov va uzaytirishlar — sotuv jadvalidan
+sales_tariffs | Тарифы | Tariflar | Каждый тариф: что это, цена, продажи, кто продаёт | Har bir tarif: nima kiradi, narx, sotuvlar, kim sotadi
+sales_history | История с мая | May oyidan tarix | Продажи, конверсия выданных лидов, выручка, тарифы и способы оплаты по месяцам — из базы школы | Sotuvlar, berilgan liddan konversiya, tushum, tariflar va to'lov usullari oylar kesimida — maktab bazasidan
+sl_recruit | Набор групп | Guruhlar nabori | Группы, которые открыла Академия: свободные места, расписание, старт — куда записывать учеников | Akademiya ochgan guruhlar: bo'sh o'rinlar, jadval, start — o'quvchini yozish uchun
+pr_enroll | Регистрация | Ro'yxatga olish | Добавить ученика, бронь места и доплата — как в старой форме, теперь в дашборде | O'quvchi qo'shish, joy band qilish va keyingi to'lov — eski formadek, endi dashboardda
+inbox | Чаты | Yozishmalar |  | 
+inbox | Чаты | Yozishmalar | Все переписки с клиентами в одном месте: Telegram, WhatsApp — чат внутри карточки клиента | Mijozlar bilan yagona yozishmalar: Telegram, WhatsApp — mijoz kartasi ichida chat
+pr | Академия | Akademiya |  | 
+pr_sum | Сводка Академии | Akademiya xulosasi | Активность, уход, учителя, группы и зона риска — на одной странице | Faollik, ketish, o'qituvchilar, guruhlar va xavf zonasi — bir sahifada
+ac_lessons | Расписание уроков | Darslar jadvali | Вчера / сегодня / завтра: все уроки по времени, первые уроки новых групп и заявки на перенос, паузу, замену | Kecha / bugun / ertaga: darslar, yangi guruhlarning birinchi darslari va so'rovlar
+ac_journal | Качество и посещаемость | Sifat va davomat | Посещаемость и качество уроков за период, активные и неактивные ученики, средний балл, журнал каждой группы по дням и неделям | Davr bo'yicha davomat va dars sifati, faol va nofaol o'quvchilar, o'rtacha baho, guruhlar jurnali kunlar va haftalar kesimida
+ac_signals | Сигналы риска | Xavf signallari | Пропуски, домашки, срок оплаты, продление и конец заморозки — кому позвонить и что получилось | Dars qoldirish, uy vazifasi, to'lov muddati, uzaytirish va muzlatish tugashi — kimga qo'ng'iroq qilish kerak va natija
+ac_rating | Рейтинги | Reytinglar | Рейтинг преподавателей и команд по отзывам учеников после уроков | O'qituvchilar va jamoalar reytingi o'quvchilar fikri bo'yicha
+ac_chat | Чат с учениками | O'quvchilar bilan chat | Переписка с учениками в Telegram: папки групп, Telegram-группы, файлы и голосовые — от аккаунта команды | Telegram: guruh papkalari, guruh chatlari, fayllar va ovozli xabarlar — jamoa akkauntidan
+ac_groups | Группы | Guruhlar | Новые группы в ERP: создание, набор, старт, команда и преподаватель. Статусы «Набор → Готова → Обучается → Завершена» | Guruh yaratish, nabor, start sanasi, jamoa va o'qituvchi — «Nabor → Tayyor → O'qimoqda → Tugadi»
+ac_teams | Команды | Jamoalar | Команды, ассистенты и очередь назначения групп. Учитель попадает в подбор для группы только через команду | Jamoalar, assistentlar va guruh berish navbati. O'qituvchi guruhga faqat jamoa orqali tushadi
+ac_students | Ученики | O'quvchilar | Ученики групп ERP: цена, оплаты, списания за уроки, заморозка и заявка на возврат | Narx, to'lovlar, dars uchun yechib olish, muzlatish va qaytarish so'rovi
+ac_refunds | Возвраты | Qaytarishlar | Заявки на возврат: расчёт, решение руководителя и выплата 1-го числа следующего месяца | Qaytarish so'rovlari: hisob, rahbar qarori va to'lov
+ac_payroll | Зарплата | O'qituvchilar ish haqi | Группы ERP: оплата за закрытые уроки — фикс, KPI, штрафы, утверждение и выгрузка | Yopilgan darslar bo'yicha oylik: fiks, KPI, jarimalar, tasdiqlash
+lms | Учебная платформа | O'quv platformasi | Конструктор курса, проверка домашек, доступы учеников | Kurs konstruktori, uy vazifalarini tekshirish, o'quvchilar kirishi
+ac_cleanup | Чистка | Tozalash | Группы без оценок и на паузе, «пропавшие» ученики — решения руководителя | Baho yo'q guruhlar va «yo'qolgan» o'quvchilar bo'yicha qarorlar
+ac_watch | Контроль уроков | Darslar nazorati | Автоотчёт по каждому уроку: начат ли, опоздание, закрыт ли, все ли оценены | Har bir dars bo'yicha avtomatik hisobot: boshlandi, kechikish, yopildi, baholar
+ac_audit | Аудит уроков | Darslar auditi | Проверка проведённых уроков: чек-лист, итог качества и штрафы | O'tkazilgan darslarni tekshirish: chek-list, sifat va jarimalar
+ac_slots | Свободное время | Mening bo'sh vaqtim | Для преподавателя: дни и часы, когда готов брать новые группы. По ним система предлагает учителя для новой группы | Qaysi kun va soatda yangi guruh olishga tayyorman — shu bo'yicha guruh beriladi
+pr_mine | Место ассистента | Assistent ish joyi | Для ассистента: свои группы, пропуски, разговоры и напоминания на сегодня | Assistent: o'z guruhlari, qoldirilgan darslar, suhbatlar va bugungi eslatmalar
+pr_grade | Журнал оценок | Baholash jurnali | Для преподавателя: оценки в группах, которые ведутся по Google-таблицам. В новых группах ERP оценки ставятся в «Моих уроках» | Hozir o'qiyotgan (jadvaldagi) guruhlar uchun: o'qituvchi darslarni baholaydi
+ac_practice | Основной | Asosiy | День ассистента: практика с учениками (15 минут в неделю, 5 000 сум) и обзвон тех, кто не пришёл на вчерашний урок | Assistent kuni: o'quvchilar bilan amaliyot va kechagi darsga kelmaganlarga qo'ng'iroq
+pr_rep | Отчёты Академии | Akademiya hisobotlari |  | 
+sales_groups | Текущие группы | Hozirgi guruhlar | Группы, которые сейчас учатся по Google-таблицам: учитель, ассистент, расписание, ученики, прогресс и посещаемость | Hozir o'qiyotgan guruhlar (Google-jadvallar): o'qituvchi, assistent, jadval, o'quvchilar, davomat
+pr_students | Все ученики | Barcha o'quvchilar | Общий список школы по таблицам: группа, учитель, ассистент, тариф, оплаты — с карточкой ученика | Maktabning umumiy ro'yxati: guruh, o'qituvchi, tarif, to'lovlar
+pr_risk | Риск ухода | Ketish xavfi | Ученики, которые перестали ходить, — кому ассистенту позвонить сейчас | Darsga kelmay qo'ygan o'quvchilar — assistent hozir qo'ng'iroq qilishi kerak
+pr_retention | Удержание | Ushlab qolish | Кто бросил, заморозился, перевёлся — и доставка книг | Kim ketdi, muzlatdi, guruh almashtirdi va kitoblar yetkazilishi
+pr_lessons | Уроки по группам | Guruhlar bo'yicha darslar | Каждая группа: уроки по расписанию, активность, ушедшие; разрез по тарифам | Har bir guruh: darslar jadval bo'yicha, faollik, ketganlar; tariflar kesimi
+pr_alloc | Распределение групп | Guruh taqsimoti | Группы до старта и идущие, свободные места, нагрузка ассистентов | Start kutayotgan va faol guruhlar, bo'sh o'rinlar, yordamchi ustozlar yuklamasi
+pr_teachers | Учителя | O'qituvchilar | Таблицы оценок с мая: насколько активны ученики, кто ушёл, проходят ли уроки по расписанию | Baholash jadvallari may oyidan: o'quvchilar darsda qanchalik faol, kim ketdi, darslar jadval bo'yicha
+pr_assist | Ассистенты | Assistentlar | Ассистенты (кураторы): их учителя, группы и дисциплина оценок по месяцам | Assistentlar (kuratorlar): o'qituvchilari, guruhlari va baholash intizomi oylar kesimida
+pr_rating | Рейтинг | Reyting | Рейтинг учеников, учителей и ассистентов — по месяцам | O'quvchilar, o'qituvchilar va assistentlar reytingi — oylar bo'yicha
+pr_payroll | ЗП по таблицам | Oylik (jadvallar bo'yicha) | Текущие группы по таблицам: учителя по урокам и посещаемости, ассистенты по разговорам; утверждение и CSV | Hozirgi guruhlar: o'qituvchilar darslar va davomat bo'yicha, assistentlar suhbatlar bo'yicha
+fin | Финансы | Moliya |  | 
+fin_sum | Сводка финансов | Moliya xulosasi | Кошельки, чистые поступления, безубыточность, способы оплаты, заявки и долги — на одной странице | Hamyonlar, sof tushum, zararsizlik, to'lov usullari, arizalar va qarzlar — bitta sahifada
+fin_ops | Операции | Operatsiyalar | Журнал движения денег: приход, расход, перевод между кошельками — вместо таблицы CashFlow | Pul harakati jurnali: kirim, chiqim, hamyonlar orasida o'tkazma — CashFlow jadvali o'rniga
+fin_sheet | Ведомость | Oylik vedomosti | Зарплатная ведомость: начисления, аванс и выплата — вместо таблицы «Oyliklar hisoboti» | Oylik vedomosti: hisoblash, avans va to'lov — «Oyliklar hisoboti» jadvali o'rniga
+fin_recon | Сверка ФОТ | FOT solishtirish | Ведомость против выплат CashFlow по людям: разница и её причина | Vedomost va CashFlow to'lovlari odamlar bo'yicha: farq va uning sababi
+fin_desk | Пульт финансиста | Moliyachi pulti | Кошельки, чистые поступления, комиссии, безубыточность, долги и тревоги | Hamyonlar, sof tushum, komissiyalar, zararsizlik nuqtasi, qarzlar va ogohlantirishlar
+fin_remind | Напоминания о долгах | Qarz eslatmalari | Кому напомнить сегодня: просрочка и срок на неделе, готовый текст и отметка | Kimga bugun eslatish kerak: muddati o'tgan va shu hafta, tayyor matn va belgi
+fin_plan | Бюджет года | Yillik byudjet | План по статьям ДДС на 12 месяцев и факт из журнала операций; отклонение больше 10% — красным | DDS moddalari bo'yicha 12 oylik reja va fakt, 10% dan ortiq og'ish qizil
+fin_budget | Бюджеты и заявки | Byudjet va arizalar | Лимиты отделов и заявки на расход: отдел → финансист → CEO → оплачено | Bo'lim limitlari va xarajat arizalari: bo'lim → moliyachi → CEO → to'landi
+fin | Финансы | Moliya | Сколько денег реально приходит: комиссии рассрочек, живые деньги, ожидаемые платежи | Hisobga qancha pul tushadi: muddatli to'lov komissiyalari, jonli pul, kutilayotgan to'lovlar
+fin_pnl | P&L и сверка | Foyda va zarar (P&L) | Прибыль по проведённым урокам, движение денег и почему прибыль ≠ деньги | Foyda o'tilgan darslar bo'yicha, pul oqimi va nega foyda ≠ pul
+fin_exp | Расходы | Xarajatlar | Структура расходов, ФОТ по отделам и все статьи по месяцам | Xarajatlar tuzilmasi, bo'limlar bo'yicha FOT va barcha moddalar oylar kesimida
+fin_pay | Зарплаты | Ish haqi | Отчёт по зарплатам: начислено, аванс, выплачено и остаток по отделам | Oyliklar hisoboti: bo'limlar bo'yicha hisoblangan, avans, berilgan va qoldiq
+fin_debt | Долги учеников | O'quvchilar qarzi | Сколько не доплатили ученики: просрочка и ожидаемые платежи | Kim qancha to'lamagan, muddati o'tgan va kutilayotgan to'lovlar
+team | Команда | Jamoa |  | 
+hr_dash | HR-дашборд | HR dashbord | Штат, текучка, испытательный срок и найм — на одном экране | Shtat, kadrlar almashinuvi, sinov muddati va ishga olish — bitta ekranda
+hr_att | Посещаемость | Davomat | Журнал по дням, штрафы и апелляции, запросы на отсутствие, правила и графики | Davomat jurnali, jarimalar, sababli yo'qlik so'rovlari va qoidalar
+my | Моя страница | Mening sahifam | Моя посещаемость, штрафы и запросы на отсутствие | O'z davomatim, jarimalarim va so'rovlarim
+org | Оргструктура | Tashkiliy tuzilma | Отделы, должности, кто кому подчиняется — вживую из базы сотрудников | Bo'limlar, lavozimlar, kim kimga bo'ysunadi — xodimlar bazasidan jonli
+hr_hire | Найм | Ishga olish | Воронка кандидатов: amoCRM «Найм» и анкета с сайта, вакансии и источники | Nomzodlar voronkasi: amoCRM «Найм» + sayt anketasi, vakansiyalar va manbalar
+hr_off | Увольнение | Ishdan bo'shash | Чек-лист: передать дела, закрыть доступы, передать группы и сделки | Chek-list: ishlarni topshirish, kirishni yopish, guruh va bitimlarni o'tkazish
+hr_kpi | KPI сотрудников | KPI | Показатели менеджеров, учителей и ассистентов в сравнении с медианой роли | Menejer, o'qituvchi va assistent ko'rsatkichlari — rol medianasi bilan solishtirish
+onboard | Онбординг | Onbording | Новый сотрудник: программа по должности, сроки, наставник и отметки | Yangi xodim: lavozim bo'yicha dastur, muddatlar, ustoz va belgilar
+fin_staff | Сотрудники | Xodimlar | Кто работает, отделы, кто пришёл и ушёл, группы за уволенными учителями | Kim ishlaydi, bo'limlar, kelgan-ketganlar va ketgan o'qituvchilarning guruhlari
+adm_users | Доступ и пароли | Kirish va parollar | Доступ в дашборд: логины, пароли и роли | Kirish: login, parol va rollar
+set | Настройки ERP | ERP sozlamalari |  | 
+set_tariffs | Тарифы | Tariflar | Единый справочник для Академии, Продаж и Финансов: вместимость, цены, ставки учителей, версии | Akademiya, Sotuv va Moliya uchun yagona ma'lumotnoma: sig'im, narxlar, o'qituvchi stavkalari, versiyalar
+set_rules | Правила Академии | Akademiya qoidalari | Штрафы, ступени опоздания, звёзды, KPI и возврат — с историей изменений | Jarimalar, kechikish pog'onalari, yulduzlar, KPI va qaytarish — versiyalar bilan
+set_telegram | Telegram | Telegram | Боты, Telegram-группы, шаблон сообщения ученику, номера Sipuni | Botlar, Telegram-guruhlar, o'quvchiga xabar shabloni, Sipuni raqamlari
+set_calls | Звонки | Qo'ng'iroqlar | Чек-лист звонка: по этим пунктам разбирается каждый записанный звонок | Qo'ng'iroq chek-listi: har bir yozilgan qo'ng'iroq shu bandlar bo'yicha tahlil qilinadi
+set_meet | Google Meet | Google Meet | Комнаты уроков, записи и AI-разбор: статус подключения и инструкция по настройке | Dars xonalari, yozuvlar va AI tahlil: ulanish holati va sozlash yo'riqnomasi
+set_import | Перенос групп | Guruhlarni ko'chirish | Пробный прогон: как действующие группы и ученики перейдут в ERP — ничего не записывается | Sinov: amaldagi guruhlar va o'quvchilar ERP'ga qanday o'tadi — hech narsa yozilmaydi
+arc | Архив | Arxiv |  | 
+archive | Архив по месяцам | Oylar arxivi | Закрытые месяцы и тренд | Yopilgan oylar va trend
+chat | Чат | Chat |  | 
+chat | Чат | Chat |  | 
+dep | Академия | Akademiya |  | 
+ac_deputy | Основной | Asosiy | Старт групп, повторные платежи, возвраты — задачи на сегодня | Guruhlar starti, takroriy to'lovlar, qaytarishlar — bugungi vazifalar
+ac_groups | Группы | Guruhlar | Создание групп, Telegram, чек-лист готовности к старту | Guruh yaratish, Telegram, startga tayyorlik chek-listi
+ac_lessons | Расписание уроков | Darslar jadvali |  | 
+ac_journal | Качество и посещаемость | Sifat va davomat |  | 
+ac_rating | Рейтинг | Reyting |  | 
+ac_teams | Команды | Jamoalar |  | 
+ac_students | Ученики | O'quvchilar |  | 
+ac_refunds | Возвраты | Qaytarishlar | Решение заместителя: сохранить ученика или передать руководителю | O'rinbosar qarori: saqlab qolish yoki rahbarga topshirish
+lms | Учебная платформа | O'quv platformasi |  | 
+ac_chat | Чат с учениками | O'quvchilar bilan chat |  | 
+ac_dep_pay | Моя зарплата | Mening ish haqim | Фикс + KPI от повторных поступлений | Fiks + takroriy to'lovlardan KPI
+ac_aud_home | Основной | Asosiy | Проверено, осталось, просрочено, среднее качество, штрафы и частые ошибки | Tekshirildi, qoldi, muddati o'tgan, o'rtacha sifat, jarimalar va ko'p uchraydigan xatolar
+ac_watch | Контроль уроков | Darslar nazorati | Автоотчёт по каждому уроку: начат ли, опоздание, закрыт ли, все ли оценены | Har bir dars bo'yicha avtomatik hisobot: boshlandi, kechikish, yopildi, baholar
+ac_audit | Аудит уроков | Darslar auditi | Проверка проведённых уроков: чек-лист, итог качества и штрафы | O'tkazilgan darslarni tekshirish: chek-list, sifat va jarimalar
+ac_journal | Качество и посещаемость | Sifat va davomat | Посещаемость и качество уроков за период | Davr bo'yicha davomat va dars sifati
+ac_rating | Рейтинг | Reyting | Рейтинг преподавателей и команд | O'qituvchilar va jamoalar reytingi
+ac_aud_pay | Моя зарплата | Mening ish haqim | Фикс, KPI, штрафы, аванс и сколько осталось получить | Fiks, KPI, jarimalar, avans va olish qoldi

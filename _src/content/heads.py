@@ -1,0 +1,62 @@
+from content.common import L, T, S, connect_team
+
+DEPT = {
+    "id": "heads", "icon": "briefcase",
+    "title": L("Руководителям других отделов", "Boshqa bo'lim rahbarlariga"),
+    "lead": L("Для руководителей отделов без своего раздела в ERP (офис, хозяйство, дизайн и т.д.): подключить людей, проверить, что все на месте, согласовать отсутствия и решить по испытательному сроку.",
+              "ERP'da o'z bo'limi bo'lmagan bo'lim rahbarlari uchun (ofis, xo'jalik, dizayn va h.k.): odamlarni ulash, hamma joyidaligini tekshirish, yo'qliklarni kelishish va sinov muddati bo'yicha qaror qilish."),
+    "cover_shot": {"src": "hd_staff"},
+    "roles": [
+        {"id": "head", "icon": "briefcase",
+         "title": L("Руководитель отдела", "Bo'lim rahbari"),
+         "lead": L("Видите своих сотрудников и их посещаемость. Сотрудники — это люди, у которых в реестре вы указаны как руководитель, и все сотрудники вашего подразделения.",
+                   "O'z xodimlaringiz va ularning davomatini ko'rasiz. Xodimlar — reyestrda siz rahbar sifatida ko'rsatilgan odamlar va bo'linmangizning barcha xodimlari."),
+         "who": [L("роль «Руководитель отдела»", "«Bo'lim rahbari» roli")],
+         "shot": {"src": "hd_staff"},
+         "parts": [
+             {"id": "start", "title": L("Что у вас в меню", "Menyungizda nima bor"),
+              "steps": [
+                  T("После входа — раздел [[Команда]]: [[Посещаемость]], [[Моя страница]], [[Сотрудники]].",
+                    "Kirgandan keyin — [[Jamoa]] bo'limi: [[Davomat]], [[Mening sahifam]], [[Xodimlar]].", link="fin_staff"),
+                  T("Список и карточки сотрудников правят HR и администратор. Вы смотрите, согласуете отсутствия и решаете по испытательному сроку.",
+                    "Xodimlar ro'yxati va kartalarini HR va administrator tahrirlaydi. Siz ko'rasiz, yo'qliklarni kelishasiz va sinov muddati bo'yicha qaror qilasiz."),
+              ],
+              "shots": [S("hd_staff", "«Сотрудники» руководителя: только свой отдел", "Rahbarning «Xodimlar» sahifasi: faqat o'z bo'limi")], "note": {"kind": "warn", "text": L("Если сразу после входа видите «Ma'lumot yuklanmadi · forbidden» — это известная ошибка доступа для этой роли, её исправляют. Сообщите администратору ERP: после исправления всё из этой инструкции заработает.", "Kirgandan so'ng darhol «Ma'lumot yuklanmadi · forbidden» chiqsa — bu shu rol uchun ma'lum kirish xatosi, u tuzatilmoqda. ERP administratoriga xabar bering: tuzatilgach, bu yo'riqnomadagi hamma narsa ishlaydi.")}},
+             connect_team("свой отдел", "o'z bo'limingiz"),
+             {"id": "check", "title": L("Проверить, что все на месте", "Hamma joyidaligini tekshirish"),
+              "steps": [
+                  T("[[Сотрудники]] → переключатель «Работают». Сверьте список с реальностью: все ли ваши люди есть, нет ли ушедших.",
+                    "[[Xodimlar]] → «Ishlaydi» almashtirgichi. Ro'yxatni haqiqat bilan solishtiring: barcha odamlaringiz bormi, ketganlar yo'qmi.", link="fin_staff"),
+                  T("Кого-то нет — значит, в реестре у него не указан руководитель («Подчиняется»). Напишите HR: ФИО, должность, ID.",
+                    "Kimdir yo'q — demak reyestrda uning rahbari («Kimga bo'ysunadi») ko'rsatilmagan. HR'ga yozing: F.I.Sh., lavozim, ID."),
+                  T("[[Посещаемость]] → «Журнал»: кто пришёл вовремя, кто опоздал или не пришёл. Отмечают турникет и HR — вы только смотрите.",
+                    "[[Davomat]] → «Jurnal»: kim o'z vaqtida keldi, kim kechikdi yoki kelmadi. Turniket va HR belgilaydi — siz faqat ko'rasiz.", link="hr_att"),
+                  T("Проверьте у каждого, что он вошёл в ERP и подключил Telegram (спросите или попросите показать «Мою страницу»).",
+                    "Har biri ERP'ga kirganini va Telegram'ni ulaganini tekshiring (so'rang yoki «Mening sahifam»ni ko'rsatishini so'rang)."),
+              ],
+              "shots": [S("hd_att", "Посещаемость своих людей", "O'z odamlaringiz davomati")]},
+             {"id": "leaves", "title": L("Согласовать отсутствие", "Yo'qlikni kelishish"),
+              "steps": [
+                  T("Сотрудник подаёт запрос со своей «Моей страницы». [[Посещаемость]] → вкладка «Отсутствия».",
+                    "Xodim so'rovni o'zining «Mening sahifam»idan yuboradi. [[Davomat]] → «Yo'qliklar» yorlig'i.", link="hr_att"),
+                  T("[[Согласовать]] или [[Отклонить]]. Согласованный день становится «уважительно», штрафы за него снимаются.",
+                    "[[Kelishish]] yoki [[Rad etish]]. Kelishilgan kun «sababli» bo'ladi, u uchun jarimalar olib tashlanadi."),
+                  T("Уведомление о запросе приходит в бот только HR — заглядывайте во вкладку каждый день или договоритесь, что HR вам пишет.",
+                    "So'rov haqidagi bildirishnoma botga faqat HR'ga keladi — yorliqqa har kuni qarang yoki HR sizga yozishiga kelishing."),
+              ],
+              "shots": [S("hd_leaves", "Запросы на отсутствие", "Yo'qlik so'rovlari")]},
+             {"id": "trial", "title": L("Испытательный срок", "Sinov muddati"),
+              "steps": [
+                  T("В [[Сотрудники]] блок «Испытательный срок: пора решать» → карточка → «Прошёл» / «Продлить срок» (новая дата) / «Не прошёл».",
+                    "[[Xodimlar]]da «Sinov muddati: qaror vaqti» bloki → karta → «O'tdi» / «Muddatni uzaytirish» (yangi sana) / «O'tmadi».", link="fin_staff"),
+              ],
+              "shots": [S("hd_card", "Карточка сотрудника", "Xodim kartasi")]},
+             {"id": "other", "title": L("Расходы и вакансии", "Xarajatlar va vakansiyalar"),
+              "check": [
+                  L("Заявку на расход отправьте финансисту (отдел, статья, сумма, зачем) — он заведёт её в ERP, CEO утвердит.", "Xarajat arizasini moliyachiga yuboring (bo'lim, modda, summa, nima uchun) — u ERP'ga kiritadi, CEO tasdiqlaydi."),
+                  L("Нужен новый человек — попросите HR открыть вакансию. Кандидатов и онбординг ведёт HR.", "Yangi odam kerak — HR'dan vakansiya ochishni so'rang. Nomzodlar va onbordingni HR yuritadi."),
+                  L("Сотрудник уходит — сообщите HR в тот же день, чтобы закрыть вход в ERP.", "Xodim ketmoqda — ERP'ga kirishni yopish uchun o'sha kuni HR'ga xabar bering."),
+              ]},
+         ]},
+    ],
+}
