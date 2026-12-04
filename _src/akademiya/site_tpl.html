@@ -1,7 +1,8 @@
 <!doctype html>
-<html lang="uz">
+<html lang="uz" data-lang="uz">
 <head>
 <meta charset="utf-8">
+<script>(() => { let l; try { l = new URLSearchParams(location.search).get('lang') || localStorage.getItem('akd_lang') } catch (e) {} l = l === 'ru' ? 'ru' : 'uz'; const h = document.documentElement; h.dataset.lang = l; h.lang = l })()</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>Akademiya · ERP yo‘riqnoma</title>
@@ -20,6 +21,12 @@ a{color:inherit}
 button{font:inherit;color:inherit}
 b{font-weight:700;color:var(--ink)}
 [hidden]{display:none!important}
+html[data-lang="uz"] [data-l="ru"],html[data-lang="ru"] [data-l="uz"]{display:none!important}
+/* переключатель языка */
+.lng{display:flex;flex-shrink:0;background:rgba(255,255,255,.1);border-radius:12px;padding:3px;gap:2px}
+.lng button{border:0;background:transparent;color:#C9D0F2;font:700 13px Manrope,sans-serif;letter-spacing:.03em;border-radius:9px;padding:8px 11px;cursor:pointer;min-width:44px}
+.lng button.on{background:#fff;color:var(--ink)}
+.lng button:not(.on):hover{color:#fff}
 
 /* шапка и поиск */
 .top{position:sticky;top:0;z-index:30;background:rgba(18,26,58,.97);backdrop-filter:saturate(1.4) blur(8px);color:#fff}
@@ -114,11 +121,6 @@ main{max-width:1240px;margin:0 auto;padding:0 16px 80px}
 .note{background:var(--soft);border-left:5px solid var(--blue)}
 .warn{background:var(--amb);border-left:5px solid var(--amb2);color:#3A2A0A}
 .ask{font-weight:700;color:var(--blue)}
-details.ru{margin-top:6px;font-size:14.5px;color:var(--muted)}
-details.ru summary{cursor:pointer;font-weight:600;color:var(--blue);font-size:13.5px;list-style:none}
-details.ru summary::before{content:"▸ "}
-details.ru[open] summary::before{content:"▾ "}
-details.ru p{margin:6px 0 0;background:var(--bg);border-radius:10px;padding:10px 12px}
 .media{min-width:0}
 .zoom{display:block;width:100%;border:0;padding:0;background:transparent;cursor:zoom-in;border-radius:14px}
 .media img,.media video{display:block;width:100%;height:auto;border-radius:12px;background:#E3E7F3}
@@ -143,7 +145,8 @@ details.ru p{margin:6px 0 0;background:var(--bg);border-radius:10px;padding:10px
 }
 @media (max-width:640px){
   .bar{flex-wrap:wrap;gap:10px;padding:10px 12px}
-  .sbox{flex-basis:100%;max-width:none}
+  .sbox{flex-basis:100%;max-width:none;order:3}
+  .lng{margin-left:auto}
   .logo small{display:none}
   :root{--hh:118px}
   .card{padding:16px}
@@ -166,35 +169,42 @@ footer{max-width:1240px;margin:0 auto;padding:24px 16px 40px;color:var(--muted);
 <body>
 <div class="top">
   <div class="bar">
-    <a class="logo" href="#/"><i>I</i><span><b>Ilm Markazi · Akademiya</b><small>ERP yo‘riqnoma · Инструкция</small></span></a>
+    <a class="logo" href="#/"><i>I</i><span><b><span data-l="uz">Ilm Markazi · Akademiya</span><span data-l="ru">Ilm Markazi · Академия</span></b><small><span data-l="uz">ERP bo‘yicha yo‘riqnoma</span><span data-l="ru">Инструкция по ERP</span></small></span></a>
     <div class="sbox" role="search">
       <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-      <input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Qidirish · Поиск: ish haqi, baho, зарплата, возврат…" aria-label="Qidirish · Поиск">
-      <button class="clr" id="clr" hidden aria-label="Tozalash · Очистить">×</button>
+      <input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Qidirish: ish haqi, baho, ko‘chirish…" aria-label="Qidirish">
+      <button class="clr" id="clr" hidden aria-label="Tozalash">×</button>
       <ul class="res" id="res" hidden></ul>
     </div>
+    <div class="lng" role="group" aria-label="Til · Язык"><button data-set="uz" title="O‘zbekcha">UZ</button><button data-set="ru" title="Русский">RU</button></div>
   </div>
 </div>
 <main>
   <section id="home">
     <div class="hero">
-      <h1>ERP’da qanday ishlash kerak — har bir lavozim uchun</h1>
-      <p>Akademiya xodimlari uchun yo‘riqnoma: ekran rasmlari, qadamlar va qisqa videolar. Инструкция по ERP для сотрудников Академии: скриншоты со стрелками, шаги и короткие видео.</p>
-      <div class="pop"><span>Ko‘p qidiriladi · Часто ищут:</span>
-        <button data-q="ish haqi">ish haqi</button><button data-q="baho qo'yish">baho qo‘yish</button><button data-q="ko'chirish">darsni ko‘chirish</button><button data-q="amaliyot">amaliyot</button><button data-q="зарплата">зарплата</button><button data-q="новая группа">новая группа</button><button data-q="возврат">возврат</button><button data-q="штраф">штраф</button>
+      <h1><span data-l="uz">ERP’da qanday ishlash kerak — har bir lavozim uchun</span><span data-l="ru">Как работать в ERP — для каждой должности</span></h1>
+      <p><span data-l="uz">Akademiya xodimlari uchun yo‘riqnoma: raqam va strelkali ekran rasmlari, qadamlar va qisqa videolar.</span><span data-l="ru">Инструкция для сотрудников Академии: скриншоты с номерами и стрелками, шаги и короткие видео.</span></p>
+      <div class="pop" data-l="uz"><span>Ko‘p qidiriladi:</span>
+        <button data-q="ish haqi">ish haqi</button><button data-q="baho qo'yish">baho qo‘yish</button><button data-q="ko'chirish">darsni ko‘chirish</button><button data-q="amaliyot">amaliyot</button><button data-q="yangi guruh">yangi guruh</button><button data-q="qaytarish">qaytarish</button><button data-q="jarima">jarima</button><button data-q="parol">parol</button>
+      </div>
+      <div class="pop" data-l="ru"><span>Часто ищут:</span>
+        <button data-q="зарплата">зарплата</button><button data-q="оценки">оценки</button><button data-q="перенос урока">перенос урока</button><button data-q="практика">практика</button><button data-q="новая группа">новая группа</button><button data-q="возврат">возврат</button><button data-q="штраф">штраф</button><button data-q="пароль">пароль</button>
       </div>
     </div>
     <div class="tiles">{{TILES}}</div>
     <div class="how">
-      <div><b>Qidiruv · Поиск</b>So‘z yozing — pastda tegishli bo‘limlar chiqadi. Напишите слово — ниже появятся подходящие разделы.</div>
-      <div><b>Raqamlar · Номера</b>Rasmdagi raqam qadam raqamiga mos. Номер на скриншоте = номер шага в тексте.</div>
-      <div><b>Havola · Ссылка</b>Sarlavha yonidagi # — bo‘lim havolasini nusxalash. Значок # у заголовка копирует ссылку на раздел.</div>
+      <div data-l="uz"><b>Qidiruv</b>So‘z yozing — pastda tegishli mavzular chiqadi. O‘zbekcha va ruscha, lotin va kirill yozuvida qidirish mumkin.</div>
+      <div data-l="ru"><b>Поиск</b>Напишите слово — ниже появятся подходящие темы. Ищет по-узбекски и по-русски, латиницей и кириллицей.</div>
+      <div data-l="uz"><b>Raqamlar</b>Rasmdagi raqam matndagi qadam raqamiga mos.</div>
+      <div data-l="ru"><b>Номера</b>Номер на скриншоте совпадает с номером шага в тексте.</div>
+      <div data-l="uz"><b>Havola</b>Sarlavha yonidagi # belgisi shu mavzu havolasini nusxalaydi — hamkasbga yuborish uchun.</div>
+      <div data-l="ru"><b>Ссылка</b>Значок # у заголовка копирует ссылку на тему — чтобы отправить коллеге.</div>
     </div>
   </section>
   {{PAGES}}
 </main>
-<footer>Ilm Markazi · Akademiya · ERP yo‘riqnoma. Rasmlar o‘quv ERP’dan, ismlar va raqamlar shartli. Скриншоты из учебной копии ERP, имена и цифры условные.</footer>
-<div class="lb" id="lb" hidden><span class="hint">Suring ↔ · Листайте ↔</span><button class="x" aria-label="Yopish · Закрыть">×</button><img alt=""></div>
+<footer><span data-l="uz">Ilm Markazi · Akademiya · ERP bo‘yicha yo‘riqnoma. Rasmlar ERP’ning o‘quv nusxasidan olingan, ismlar va raqamlar shartli.</span><span data-l="ru">Ilm Markazi · Академия · Инструкция по ERP. Скриншоты из учебной копии ERP, имена и цифры условные.</span></footer>
+<div class="lb" id="lb" hidden><span class="hint"><span data-l="uz">Suring ↔</span><span data-l="ru">Листайте ↔</span></span><button class="x" aria-label="Yopish · Закрыть">×</button><img alt=""></div>
 <script id="idx" type="application/json">{{INDEX}}</script>
 <script id="roles" type="application/json">{{ROLES}}</script>
 <script>
@@ -238,7 +248,37 @@ footer{max-width:1240px;margin:0 auto;padding:24px 16px 40px;color:var(--muted);
     ['команда', 'команды', 'jamoa'],
     ['отчет', 'hisobot'],
   ].map((g) => g.map(norm))
-  const DOC = IDX.map((d) => ({ d, t: norm(d.t), s: norm(d.s + ' ' + d.e), b: norm(d.b + ' ' + d.ru), r: norm(RN[d.r].uz + ' ' + RN[d.r].ru) }))
+  // язык страницы: ?lang= → сохранённый → uz (выставлен ещё в <head>)
+  const H = document.documentElement
+  let LANG = H.dataset.lang === 'ru' ? 'ru' : 'uz'
+  const T = {
+    ph: { uz: 'Qidirish: ish haqi, baho, ko‘chirish…', ru: 'Поиск: зарплата, оценки, возврат…' },
+    q: { uz: 'Qidirish', ru: 'Поиск' },
+    clr: { uz: 'Tozalash', ru: 'Очистить' },
+    empty: { uz: 'Topilmadi. Boshqa so‘z bilan urinib ko‘ring: «baho», «ish haqi», «ko‘chirish».', ru: 'Ничего не найдено. Попробуйте другое слово: «оценки», «зарплата», «возврат».' },
+    partial: { uz: 'Aniq mos kelmadi, o‘xshashlari:', ru: 'Точного совпадения нет, похожие:' },
+    vid: { uz: '▶ video', ru: '▶ видео' },
+    copied: { uz: 'Havola nusxalandi', ru: 'Ссылка скопирована' },
+    site: { uz: 'Akademiya · ERP bo‘yicha yo‘riqnoma', ru: 'Академия · Инструкция по ERP' },
+  }
+  function setLang(l, save = true) {
+    LANG = l === 'ru' ? 'ru' : 'uz'
+    H.dataset.lang = LANG; H.lang = LANG
+    if (save) { try { localStorage.setItem('akd_lang', LANG) } catch (e) {} }
+    $$('.lng button').forEach((b) => b.classList.toggle('on', b.dataset.set === LANG))
+    $('#q').placeholder = T.ph[LANG]; $('#q').setAttribute('aria-label', T.q[LANG]); $('#clr').setAttribute('aria-label', T.clr[LANG])
+    const u = new URL(location.href)
+    if (u.searchParams.has('lang')) { u.searchParams.set('lang', LANG); history.replaceState(null, '', u) }
+    setTitle()
+    if (!$('#res').hidden) render()
+  }
+  $$('.lng button').forEach((b) => b.addEventListener('click', () => setLang(b.dataset.set)))
+  function setTitle() {
+    const role = (location.hash || '#/').split('/')[1]
+    document.title = role && RN[role] ? `${RN[role][LANG]} — ${T.site[LANG]}` : T.site[LANG]
+  }
+  // поиск идёт по обоим языкам сразу, показ — на выбранном
+  const DOC = IDX.map((d) => ({ d, t: norm(d.uz.t + ' ' + d.ru.t), s: norm([d.uz.s, d.uz.e, d.ru.s, d.ru.e].join(' ')), b: norm(d.uz.b + ' ' + d.ru.b), r: norm(RN[d.r].uz + ' ' + RN[d.r].ru) }))
   // варианты слова: само слово и транслит (точные), синонимы группы (слабее)
   function variants(tok) {
     const v = new Map([[tok, 1]])
@@ -300,14 +340,15 @@ footer{max-width:1240px;margin:0 auto;padding:24px 16px 40px;color:var(--muted);
     items = list
     cur = -1
     if (!list.length) {
-      res.innerHTML = '<li class="empty">Topilmadi · Ничего не найдено. Boshqa so‘z bilan urinib ko‘ring: «baho», «ish haqi», «зарплата», «возврат».</li>'
+      res.innerHTML = `<li class="empty">${esc(T.empty[LANG])}</li>`
     } else {
-      res.innerHTML = (partial ? '<li class="hd">Aniq mos kelmadi, o‘xshashlari · Точного совпадения нет, похожие:</li>' : '') + list.map(({ x }, i) => {
-        const d = x.d, r = RN[d.r]
-        const body = d.b || d.ru
-        const sn = re && re.test(d.b) ? snippet(d.b, re) : re && re.test(d.ru) ? snippet(d.ru, re) : snippet(body, null)
-        const ti = hl(esc(d.t), re)
-        return `<li><a href="#/${d.r}/${d.c}" data-i="${i}"><span class="rt"><span class="rl">${esc(r.uz)} · ${esc(r.ru)}</span>${d.v ? '<span class="vb">▶ video</span>' : ''}</span><span class="ti">${ti}</span><span class="sn">${sn}</span></a></li>`
+      const OT = LANG === 'uz' ? 'ru' : 'uz'
+      res.innerHTML = (partial ? `<li class="hd">${esc(T.partial[LANG])}</li>` : '') + list.map(({ x }, i) => {
+        const d = x.d, r = RN[d.r], a = d[LANG], o = d[OT]
+        // фрагмент текста: где нашлось на выбранном языке; если только на втором — оттуда
+        const sn = re && re.test(a.b) ? snippet(a.b, re) : re && re.test(o.b) ? snippet(o.b, re) : snippet(a.b, null)
+        const ti = hl(esc(a.t), re)
+        return `<li><a href="#/${d.r}/${d.c}" data-i="${i}"><span class="rt"><span class="rl">${esc(r[LANG])}</span>${d.v ? `<span class="vb">${T.vid[LANG]}</span>` : ''}</span><span class="ti">${ti}</span><span class="sn">${sn}</span></a></li>`
       }).join('')
     }
     res.hidden = false
@@ -336,7 +377,8 @@ footer{max-width:1240px;margin:0 auto;padding:24px 16px 40px;color:var(--muted);
     const page = role && $('#r-' + role)
     $('#home').hidden = !!page
     $$('.role').forEach((s) => { s.hidden = s !== page })
-    document.title = page ? `${RN[role].uz} · ${RN[role].ru} — ERP yo‘riqnoma` : 'Akademiya · ERP yo‘riqnoma'
+    $$('video').forEach((v) => v.pause())
+    setTitle()
     if (!page) { window.scrollTo({ top: 0 }); return }
     const el = card && $('#c-' + role + '-' + card)
     if (el) {
@@ -358,7 +400,11 @@ footer{max-width:1240px;margin:0 auto;padding:24px 16px 40px;color:var(--muted);
     $$('.seg button', m).forEach((b) => b.classList.toggle('on', (b.dataset.v === 'vid') === on))
     const pi = $('.pane.img', m), pv = $('.pane.vid', m)
     if (pi && pv) { pi.hidden = on; pv.hidden = !on }
-    if (on) { if (!v.src) v.src = v.dataset.src; v.play().catch(() => {}) } else v.pause()
+    if (on) {
+      $$('video').forEach((o) => { if (o !== v) o.pause() })   // играет только один ролик
+      if (!v.src) v.src = v.dataset.src
+      v.play().catch(() => {})
+    } else v.pause()
   }
   document.addEventListener('click', (e) => {
     const sb = e.target.closest('.seg button')
@@ -369,8 +415,9 @@ footer{max-width:1240px;margin:0 auto;padding:24px 16px 40px;color:var(--muted);
     if (z) { const lb = $('#lb'), img = $('img', lb); img.src = z.dataset.full; lb.classList.toggle('ph', !!z.closest('.phone')); lb.hidden = false; document.body.style.overflow = 'hidden'; return }
     const l = e.target.closest('.lnk')
     if (l) {
-      const url = location.href.split('#')[0] + '#/' + l.dataset.a
-      ;(navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(() => toast('Havola nusxalandi · Ссылка скопирована'), () => { location.hash = '#/' + l.dataset.a })
+      // ссылка открывается на том же языке, на каком её скопировали
+      const url = location.origin + location.pathname + '?lang=' + LANG + '#/' + l.dataset.a
+      ;(navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(() => toast(T.copied[LANG]), () => { location.hash = '#/' + l.dataset.a })
     }
   })
   $$('video[data-src]').forEach((v) => v.addEventListener('play', () => { if (!v.src) v.src = v.dataset.src }))
@@ -380,6 +427,8 @@ footer{max-width:1240px;margin:0 auto;padding:24px 16px 40px;color:var(--muted);
   lb.addEventListener('click', (e) => { if (e.target === lb || e.target.closest('.x')) closeLb() })
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !lb.hidden) closeLb() })
   function toast(t) { const d = document.createElement('div'); d.className = 'toast'; d.textContent = t; document.body.appendChild(d); setTimeout(() => d.remove(), 1800) }
+  // язык из ссылки (?lang=ru) запоминаем, без него — только применяем
+  setLang(LANG, new URLSearchParams(location.search).has('lang'))
 })()
 </script>
 </body>

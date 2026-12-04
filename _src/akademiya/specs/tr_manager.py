@@ -1,0 +1,90 @@
+# Перевод specs/manager.py на узбекский. Ключи CARDS — id карточек исходника.
+LANG = "uz"
+TITLE = "Akademik menejer uchun ERP yo‘riqnomasi"
+SECTIONS = {
+    "groups": "Guruhlar: yaratish, Telegram-guruh, startga tayyorlik.",
+    "students": "O‘quvchilar: to‘lovlar, xavf signallari, qaytarishlar.",
+    "daily": "Har kungi tartib.",
+}
+CARDS = {
+    "cover": dict(
+        eyebrow="Ilm Markazi · Akademiya",
+        title="Akademik menejer uchun ERP yo‘riqnomasi",
+        sub="Yangi guruhlar, Telegram-guruhlar, o‘quvchilar to‘lovlari va xavf signallari",
+    ),
+    "groups": dict(
+        eyebrow="Guruhlar · Группы",
+        title="Guruhlar",
+        steps=["**Новая группа** (yangi guruh) — sotuv bo‘limi yig‘gan nabor uchun guruh yaratish."],
+        note="Guruh yo‘li: Набор → Готова → Обучается → Завершена. Qizil qator — qaror talab qiladigan guruh (masalan, start sanasi o‘tgan, lekin nabor yo‘q).",
+    ),
+    "newgroup": dict(
+        eyebrow="Guruhlar · Группы",
+        title="«Новая группа»: qanday to‘ldiriladi",
+        steps=["**Код группы** (guruh kodi) — lotin harflari va raqam, chiziqchasiz.",
+               "**Тариф**.",
+               "**Дни занятий** (dars kunlari), dars vaqti va rejalashtirilgan start sanasi.",
+               "**Команда и преподаватель** (jamoa va o‘qituvchi) — tizim navbat bo‘yicha bo‘sh o‘qituvchini taklif qiladi.",
+               "**Telegram-группа** — oldindan yaratilgan bo‘sh guruhni tanlang.",
+               "**Создать группу** (guruh yaratish)."],
+    ),
+    "tg": dict(
+        eyebrow="Guruhlar · Группы",
+        title="Telegram-guruhni bog‘lash",
+        lead="Guruh kartochkasini oching. «Telegram-группа» blokida guruh nomi, ID va botlar ulangan-ulanmagani ko‘rinadi.",
+        steps=[(1, "**Привязать Telegram-группу** (Telegram-guruhni bog‘lash) — agar guruh hali bog‘lanmagan bo‘lsa."),
+               (0, "Bog‘langandan keyin — **«Проверить соединение»** (ulanishni tekshirish) va **«Заменить привязку»** (bog‘lanishni almashtirish).")],
+        note="Bog‘lashdan oldin: Telegramda guruh yarating, o‘qituvchilar va assistentlar botlarini qo‘shing, o‘qituvchilar botini administrator qiling.",
+    ),
+    "ready": dict(
+        eyebrow="Guruhlar · Группы",
+        title="Startga tayyorlik",
+        steps=["**Заполненность** (to‘lganlik) — nechta o‘quvchi yozilgan va boshlash uchun minimum.",
+               "**Привязать Telegram-группу**.",
+               "**Чек-лист готовности** (tayyorlik chek-listi) — hali nima qilinmagan.",
+               "**Отметить** (belgilash) — qo‘lda belgi qo‘yish (kim va qachon qo‘ygani saqlanadi)."],
+    ),
+    "students": dict(
+        eyebrow="O‘quvchilar · Ученики",
+        title="O‘quvchilar: qarzlar va kutilayotgan to‘lovlar",
+        steps=["**Учеников в минусе** (balansi minusdagi o‘quvchilar).",
+               "**Ожидаемых платежей** (kutilayotgan to‘lovlar) — tanlangan davrda.",
+               "**«В минусе»** filtri.",
+               "**«Ждём оплату в периоде»** filtri."],
+        note="Qatorni bosing — o‘quvchi kartochkasi ochiladi.",
+    ),
+    "payment": dict(
+        eyebrow="O‘quvchilar · Ученики",
+        title="To‘lov kiritish",
+        steps=["**Внести оплату** (to‘lov kiritish) — o‘quvchi kartochkasining «Действия» blokida.",
+               "**Сумма** — so‘mda.",
+               "**Комментарий** (izoh) — ixtiyoriy.",
+               "**Сохранить** (saqlash) — balans va to‘lov jadvali yangilanadi."],
+        note="Yonida: «Заморозить», «Сменить группу», «Заявка на возврат». Pastda — bugun so‘rov berilsa, qaytarish hisob-kitobi va balans harakatlari.",
+    ),
+    "signals": dict(
+        eyebrow="O‘quvchilar · Ученики",
+        title="Xavf signallari: to‘lov va uzaytirish",
+        steps=["**Открытые** (ochiq signallar) va sabablari: to‘lov muddati yaqin, to‘lov muddati o‘tgan, to‘langan darslar tugab qolyapti.",
+               "**Связался** (bog‘landim) — natijani yozish.",
+               "**Не дозвонился** (bog‘lana olmadim).",
+               "**Ученик уходит** (o‘quvchi ketmoqda)."],
+        note="To‘lov va uzaytirish — menejer vazifasi, dars qoldirish va uy vazifalari — assistentniki. Tizim o‘quvchilarga o‘zi hech narsa yozmaydi.",
+    ),
+    "refunds": dict(
+        eyebrow="O‘quvchilar · Ученики",
+        title="Qaytarishlar",
+        steps=[(0, "Plitkalar: o‘rinbosarni kutmoqda, rahbar hal qiladi, to‘lovga, to‘lab berildi, saqlab qolindi, rad etildi."),
+               (0, "**Как идёт возврат**: so‘rov → o‘rinbosar → rahbar → 1-sanada to‘lab berish.")],
+        note="So‘rovni assistent o‘quvchi kartochkasidan beradi. Summa: to‘langan summa minus o‘tilgan darslar minus komplekt 500 000.",
+    ),
+    "daily": dict(
+        eyebrow="Har kuni",
+        title="Menejerning kun tartibi",
+        items=["**Группы**: yangi naborlar — guruh yarating, o‘qituvchini tekshiring.",
+               "Har bir guruhda start oldidan — **bog‘langan Telegram-guruh**.",
+               "Shu hafta start oladigan guruhlarda — **Чек-лист готовности**.",
+               "**Ученики** → «Ждём оплату» va «В минусе».",
+               "**Сигналы риска** (xavf signallari): to‘lov va uzaytirish — qo‘ng‘iroq qiling va natijani yozing."],
+    ),
+}
