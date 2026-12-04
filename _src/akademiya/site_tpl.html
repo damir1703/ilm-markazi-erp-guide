@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Akademiya · ERP yo‘riqnoma</title>
+<meta name="description" content="Ilm Markazi ERP: Akademiya xodimlari uchun yo‘riqnoma · Инструкция по ERP для сотрудников Академии">
+<meta name="theme-color" content="#121A3A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{--ink:#121A3A;--text:#1B2240;--muted:#5A6382;--bg:#F3F5FB;--card:#fff;--line:#E3E7F2;--blue:#3346E6;--blue2:#2433B8;--soft:#EEF1FF;--or:#FF4D1A;--amb:#FFF1DA;--amb2:#E0901C;--r:20px;--hh:64px}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(var(--hh) + 16px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+h1,h2,h3,h4{font-family:Manrope,Inter,system-ui,sans-serif;color:var(--ink);margin:0;letter-spacing:-.01em}
+a{color:inherit}
+button{font:inherit;color:inherit}
+b{font-weight:700;color:var(--ink)}
+[hidden]{display:none!important}
+
+/* шапка и поиск */
+.top{position:sticky;top:0;z-index:30;background:rgba(18,26,58,.97);backdrop-filter:saturate(1.4) blur(8px);color:#fff}
+.bar{max-width:1240px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:14px;min-height:var(--hh)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0}
+.logo i{width:34px;height:34px;border-radius:10px;background:var(--blue);display:grid;place-items:center;font:800 18px Manrope,sans-serif;font-style:normal;color:#fff}
+.logo span{display:flex;flex-direction:column;line-height:1.15}
+.logo b{color:#fff;font:800 15px Manrope,sans-serif}
+.logo small{color:#9AA6D6;font-size:12px}
+.sbox{position:relative;flex:1;max-width:640px;margin-left:auto}
+.sbox input{width:100%;height:44px;border-radius:12px;border:0;background:#fff;color:var(--ink);padding:0 40px 0 42px;font:500 16px Inter,sans-serif;outline:none;box-shadow:0 0 0 0 var(--or)}
+.sbox input:focus{box-shadow:0 0 0 3px rgba(255,77,26,.55)}
+.sbox svg{position:absolute;left:13px;top:12px;width:20px;height:20px;stroke:#7A84A6}
+.sbox input::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
+.sbox .clr{position:absolute;right:6px;top:6px;width:32px;height:32px;border:0;border-radius:8px;background:transparent;color:#7A84A6;font-size:20px;cursor:pointer}
+.res{position:absolute;left:0;right:0;top:50px;background:#fff;color:var(--text);border-radius:16px;box-shadow:0 18px 50px rgba(10,14,40,.35);max-height:min(70vh,560px);overflow:auto;padding:6px;margin:0;list-style:none}
+.res li a{display:block;padding:11px 12px;border-radius:12px;text-decoration:none}
+.res li a:hover,.res li a.on{background:var(--soft)}
+.res .rt{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.res .rl{font-size:11.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--blue);white-space:nowrap}
+.res .ti{font:700 15.5px Manrope,sans-serif;color:var(--ink)}
+.res .vb{font-size:12px;color:var(--or);font-weight:700}
+.res .sn{display:block;font-size:13.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.res mark{background:#FFE2D6;color:var(--ink);border-radius:3px;padding:0 1px}
+.res .empty{padding:14px;color:var(--muted);font-size:14px}
+.res .hd{padding:8px 12px 4px;font-size:12px;color:var(--muted)}
+
+/* главная */
+main{max-width:1240px;margin:0 auto;padding:0 16px 80px}
+.hero{padding:34px 0 18px}
+.hero h1{font-size:clamp(28px,5.4vw,46px);line-height:1.08;font-weight:800;max-width:820px}
+.hero p{color:var(--muted);font-size:17px;margin:12px 0 0;max-width:760px}
+.pop{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.pop span{font-size:13px;color:var(--muted);align-self:center;margin-right:2px}
+.pop button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 13px;font-size:14px;cursor:pointer}
+.pop button:hover{border-color:var(--blue);color:var(--blue)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px;margin-top:22px}
+.tile{display:grid;grid-template-columns:52px 1fr;gap:4px 14px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease,border-color .15s}
+.tile:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(18,26,58,.10);border-color:#C9D0EA}
+.tile .ic{grid-row:span 3;width:52px;height:52px;border-radius:14px;background:var(--soft);display:grid;place-items:center}
+.tile .ic svg{width:26px;height:26px;stroke:var(--blue);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tile .tt{display:flex;flex-direction:column}
+.tile .tt b{font:800 19px/1.2 Manrope,sans-serif}
+.tile .tt i{font-style:normal;color:var(--muted);font-size:14px}
+.tile .bl{font-size:14.5px;color:var(--text)}
+.tile .ct{font-size:13px;font-weight:600;color:var(--blue)}
+.how{margin-top:26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.how div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;font-size:14.5px;color:var(--muted)}
+.how b{display:block;margin-bottom:2px}
+
+/* страница роли */
+.rhead{padding:22px 0 8px}
+.back{font-size:14px;color:var(--blue);text-decoration:none;font-weight:600}
+.rhead h1{font-size:clamp(28px,5vw,42px);font-weight:800;margin-top:10px;line-height:1.1}
+.rsub{color:var(--muted);margin:6px 0 0;font-size:16px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:14px 0 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex-shrink:0;border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600;text-decoration:none;color:var(--ink)}
+.chip:hover{border-color:var(--blue);color:var(--blue)}
+.vids{margin:14px 0 6px}
+.vids h2,.sech{font-size:22px;font-weight:800;margin:26px 0 12px}
+.vids h2{margin-top:10px}
+.vrow{display:flex;gap:12px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}
+.vthumb{position:relative;flex:0 0 auto;width:250px;border-radius:16px;overflow:hidden;background:var(--ink);text-decoration:none;color:#fff;aspect-ratio:16/10}
+.vthumb img{width:100%;height:100%;object-fit:cover;object-position:top;opacity:.78;display:block}
+.vthumb .play{position:absolute;left:12px;top:12px;width:38px;height:38px;border-radius:50%;background:var(--or);display:grid;place-items:center;font-size:15px;padding-left:3px}
+.vthumb .vt{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;background:linear-gradient(transparent,rgba(10,14,40,.92));font:700 14.5px/1.3 Manrope,sans-serif}
+.cards{display:flex;flex-direction:column;gap:16px}
+
+/* карточка */
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;display:grid;gap:18px;scroll-margin-top:calc(var(--hh) + 16px)}
+.card.flash{animation:fl 1.6s ease}
+@keyframes fl{0%,40%{box-shadow:0 0 0 4px rgba(255,77,26,.6)}100%{box-shadow:0 0 0 0 rgba(255,77,26,0)}}
+.eyebrow{margin:0;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+.card h3{font-size:22px;line-height:1.2;font-weight:800;margin:4px 0 10px;display:flex;gap:8px;align-items:flex-start}
+.lnk{border:0;background:transparent;color:#B5BCD6;font:700 18px Manrope,sans-serif;cursor:pointer;padding:0 4px;margin-left:auto;border-radius:6px}
+.lnk:hover{color:var(--or)}
+.lead{margin:0 0 12px;color:var(--muted)}
+.steps,.rules,.flow,.marks{list-style:none;margin:0 0 12px;padding:0;display:flex;flex-direction:column;gap:10px}
+.steps li,.rules li,.marks li{display:flex;gap:12px;align-items:flex-start}
+.n{flex-shrink:0;width:28px;height:28px;border-radius:50%;background:var(--or);color:#fff;font:800 14px/28px Manrope,sans-serif;text-align:center;box-shadow:0 2px 6px rgba(255,77,26,.35);margin-top:-2px}
+.n.dot{width:10px;height:10px;margin:7px 9px 0;background:var(--blue);box-shadow:none}
+.tk{flex-shrink:0;width:26px;height:26px;border-radius:50%;background:#FFD58A;color:var(--ink);font:800 13px/26px Manrope,sans-serif;text-align:center}
+.rules.daily .tk{background:#1F7A3E;color:#fff}
+.flow li{display:flex;gap:12px;background:var(--bg);border-radius:14px;padding:12px 14px}
+.flow .fn{flex-shrink:0;font:800 22px/1 Manrope,sans-serif;color:var(--blue);width:22px}
+.flow h4{font-size:16px;margin-bottom:2px}
+.flow p{margin:0;font-size:15px;color:var(--muted)}
+.marks .mk{flex-shrink:0;min-width:88px;text-align:center;font-weight:700;font-size:14px;border-radius:8px;padding:2px 8px}
+.m5{background:#1F7A3E;color:#F5F6FA}.m4{background:#5FD38A;color:#10301C}.m3{background:#F4C63D;color:#3A2A0A}.m2{background:#F08A8A;color:#3A0E0E}.m1{background:#D33A3A;color:#FBF4F4}.m0{background:#7A1A24;color:#FBF4F4}
+.note,.warn{margin:0 0 10px;border-radius:12px;padding:11px 14px;font-size:15px}
+.note{background:var(--soft);border-left:5px solid var(--blue)}
+.warn{background:var(--amb);border-left:5px solid var(--amb2);color:#3A2A0A}
+.ask{font-weight:700;color:var(--blue)}
+details.ru{margin-top:6px;font-size:14.5px;color:var(--muted)}
+details.ru summary{cursor:pointer;font-weight:600;color:var(--blue);font-size:13.5px;list-style:none}
+details.ru summary::before{content:"▸ "}
+details.ru[open] summary::before{content:"▾ "}
+details.ru p{margin:6px 0 0;background:var(--bg);border-radius:10px;padding:10px 12px}
+.media{min-width:0}
+.zoom{display:block;width:100%;border:0;padding:0;background:transparent;cursor:zoom-in;border-radius:14px}
+.media img,.media video{display:block;width:100%;height:auto;border-radius:12px;background:#E3E7F3}
+.media.desk .zoom,.media.desk video{box-shadow:0 6px 24px rgba(18,26,58,.14);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.media.phone .pane,.media.phone>.zoom{max-width:330px;margin:0 auto}
+.media.phone img,.media.phone video{border-radius:28px;border:8px solid var(--ink);box-shadow:0 14px 34px rgba(18,26,58,.25);background:var(--ink)}
+.seg{display:inline-flex;background:var(--bg);border-radius:12px;padding:4px;margin-bottom:10px;gap:4px}
+.media.phone .seg{display:flex;max-width:330px;margin:0 auto 10px}
+.seg button{white-space:nowrap;border:0;background:transparent;border-radius:9px;padding:7px 14px;font-weight:600;font-size:14px;cursor:pointer;flex:1;color:var(--muted)}
+.seg button.on{background:#fff;color:var(--ink);box-shadow:0 1px 4px rgba(18,26,58,.12)}
+.seg button[data-v=vid]{color:var(--or)}
+.seg button[data-v=vid].on{color:var(--or)}
+
+@media (min-width:900px){
+  .bar{gap:24px}
+  .card.desk{grid-template-columns:minmax(300px,400px) 1fr;align-items:start;padding:24px}
+  .card.phone{grid-template-columns:1fr 340px;align-items:start;padding:24px}
+  .card.text{padding:24px 28px}
+  .card.text .rules,.card.text .flow{max-width:900px}
+  .flow{flex-direction:row}
+  .flow li{flex:1;flex-direction:column;gap:6px}
+}
+@media (max-width:640px){
+  .bar{flex-wrap:wrap;gap:10px;padding:10px 12px}
+  .sbox{flex-basis:100%;max-width:none}
+  .logo small{display:none}
+  :root{--hh:118px}
+  .card{padding:16px}
+  .card h3{font-size:20px}
+}
+
+/* увеличение кадра */
+.lb{position:fixed;inset:0;z-index:50;background:rgba(8,11,30,.94);overflow:auto;-webkit-overflow-scrolling:touch}
+.lb img{display:block;margin:56px auto 24px;max-width:none;width:min(1600px,max(calc(100% - 24px),1100px));height:auto;border-radius:10px}
+.lb .hint{position:fixed;left:12px;top:14px;color:#fff;background:rgba(18,26,58,.92);padding:6px 12px;border-radius:10px;font-size:13px;z-index:51}
+.lb.ph img{width:min(520px,calc(100% - 24px))}
+.lb.ph .hint{display:none}
+@media (min-width:1100px){.lb .hint{display:none}}
+.lb .x{position:fixed;right:12px;top:10px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--ink);font-size:24px;cursor:pointer;z-index:51}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:12px;font-weight:600;font-size:14px;z-index:60;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+footer{max-width:1240px;margin:0 auto;padding:24px 16px 40px;color:var(--muted);font-size:13px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="bar">
+    <a class="logo" href="#/"><i>I</i><span><b>Ilm Markazi · Akademiya</b><small>ERP yo‘riqnoma · Инструкция</small></span></a>
+    <div class="sbox" role="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Qidirish · Поиск: ish haqi, baho, зарплата, возврат…" aria-label="Qidirish · Поиск">
+      <button class="clr" id="clr" hidden aria-label="Tozalash · Очистить">×</button>
+      <ul class="res" id="res" hidden></ul>
+    </div>
+  </div>
+</div>
+<main>
+  <section id="home">
+    <div class="hero">
+      <h1>ERP’da qanday ishlash kerak — har bir lavozim uchun</h1>
+      <p>Akademiya xodimlari uchun yo‘riqnoma: ekran rasmlari, qadamlar va qisqa videolar. Инструкция по ERP для сотрудников Академии: скриншоты со стрелками, шаги и короткие видео.</p>
+      <div class="pop"><span>Ko‘p qidiriladi · Часто ищут:</span>
+        <button data-q="ish haqi">ish haqi</button><button data-q="baho qo'yish">baho qo‘yish</button><button data-q="ko'chirish">darsni ko‘chirish</button><button data-q="amaliyot">amaliyot</button><button data-q="зарплата">зарплата</button><button data-q="новая группа">новая группа</button><button data-q="возврат">возврат</button><button data-q="штраф">штраф</button>
+      </div>
+    </div>
+    <div class="tiles">{{TILES}}</div>
+    <div class="how">
+      <div><b>Qidiruv · Поиск</b>So‘z yozing — pastda tegishli bo‘limlar chiqadi. Напишите слово — ниже появятся подходящие разделы.</div>
+      <div><b>Raqamlar · Номера</b>Rasmdagi raqam qadam raqamiga mos. Номер на скриншоте = номер шага в тексте.</div>
+      <div><b>Havola · Ссылка</b>Sarlavha yonidagi # — bo‘lim havolasini nusxalash. Значок # у заголовка копирует ссылку на раздел.</div>
+    </div>
+  </section>
+  {{PAGES}}
+</main>
+<footer>Ilm Markazi · Akademiya · ERP yo‘riqnoma. Rasmlar o‘quv ERP’dan, ismlar va raqamlar shartli. Скриншоты из учебной копии ERP, имена и цифры условные.</footer>
+<div class="lb" id="lb" hidden><span class="hint">Suring ↔ · Листайте ↔</span><button class="x" aria-label="Yopish · Закрыть">×</button><img alt=""></div>
+<script id="idx" type="application/json">{{INDEX}}</script>
+<script id="roles" type="application/json">{{ROLES}}</script>
+<script>
+(() => {
+  const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)]
+  const IDX = JSON.parse($('#idx').textContent), ROLES = JSON.parse($('#roles').textContent)
+  const RN = Object.fromEntries(ROLES.map((r) => [r.k, r]))
+  const AP = /[ʻʼ’‘`´']/g
+  const norm = (s) => (s || '').toLowerCase().replace(/ё/g, 'е').replace(AP, '').replace(/[«»"“”().,:;!?—–\-/·+×→←%№]/g, ' ').replace(/\s+/g, ' ').trim()
+  const C2L = { а: 'a', б: 'b', в: 'v', г: 'g', д: 'd', е: 'e', ж: 'j', з: 'z', и: 'i', й: 'y', к: 'k', л: 'l', м: 'm', н: 'n', о: 'o', п: 'p', р: 'r', с: 's', т: 't', у: 'u', ф: 'f', х: 'x', ц: 'ts', ч: 'ch', ш: 'sh', щ: 'sh', ъ: '', ы: 'i', ь: '', э: 'e', ю: 'yu', я: 'ya', ў: 'o', қ: 'q', ғ: 'g', ҳ: 'h' }
+  const cyr2lat = (s) => s.replace(/[а-яўқғҳ]/g, (c) => C2L[c] ?? c)
+  const L2 = [['sh', 'ш'], ['ch', 'ч'], ['yo', 'е'], ['yu', 'ю'], ['ya', 'я'], ['ts', 'ц'], ['zh', 'ж']]
+  const L1 = { a: 'а', b: 'б', v: 'в', g: 'г', d: 'д', e: 'е', j: 'ж', z: 'з', i: 'и', y: 'й', k: 'к', l: 'л', m: 'м', n: 'н', o: 'о', p: 'п', r: 'р', s: 'с', t: 'т', u: 'у', f: 'ф', x: 'х', h: 'х', q: 'к', w: 'в', c: 'к' }
+  const lat2cyr = (s) => { for (const [a, b] of L2) s = s.split(a).join(b); return s.replace(/[a-z]/g, (c) => L1[c] ?? c) }
+  const SYN = [
+    ['зарплата', 'зп', 'ведомость', 'выплата', 'оклад', 'фикс', 'аванс', 'kpi', 'ish haqi', 'ish haqqi', 'maosh', 'oylik', 'моя зарплата'],
+    ['возврат', 'вернуть деньги', 'qaytarish', 'pul qaytarish', 'refund'],
+    ['заморозка', 'заморозить', 'пауза', 'muzlatish', 'muzlatilgan'],
+    ['оценка', 'оценки', 'оценить', 'баллы', 'журнал', 'baho', 'baholar', 'baholash', 'jurnal'],
+    ['урок', 'уроки', 'занятие', 'dars', 'darslar'],
+    ['начать урок', 'начать', 'darsni boshlash', 'boshlash'],
+    ['закрыть урок', 'закрыть', 'darsni yopish', 'yopish'],
+    ['группа', 'группы', 'guruh', 'guruhlar'],
+    ['новая группа', 'создать группу', 'yangi guruh'],
+    ['ученик', 'ученики', 'студент', 'oquvchi', 'oquvchilar', 'talaba'],
+    ['перенос', 'перенести', 'kochirish', 'otkazish'],
+    ['замена', 'заменить', 'almashtirish'],
+    ['заявка', 'запрос', 'sorov', 'ariza', 'arizalar'],
+    ['штраф', 'штрафы', 'jarima', 'jarimalar'],
+    ['опоздание', 'опоздал', 'kechikish', 'kechikdi', 'kech'],
+    ['пароль', 'логин', 'вход', 'войти', 'parol', 'login', 'kirish'],
+    ['посещаемость', 'пропуск', 'пропуски', 'davomat', 'kelmadi', 'qatnashmadi', 'kelmaganlar'],
+    ['практика', 'разговорная практика', 'amaliyot', 'amaliyotlar'],
+    ['звонок', 'позвонить', 'qongiroq', 'sipuni'],
+    ['качество', 'аудит', 'проверка', 'sifat', 'nazorat', 'tekshirish'],
+    ['рейтинг', 'отзывы', 'звезды', 'звезда', 'reyting', 'yulduz', 'fikr'],
+    ['чат', 'переписка', 'сообщение', 'телеграм', 'telegram', 'yozishma', 'xabar', 'messenjer', 'мессенджер'],
+    ['оплата', 'платеж', 'баланс', 'долг', 'минус', 'tolov', 'qarz', 'minus', 'balans'],
+    ['расписание', 'время', 'слот', 'jadval', 'vaqt', 'bosh vaqt'],
+    ['уведомления', 'колокольчик', 'bildirishnoma'],
+    ['команда', 'команды', 'jamoa'],
+    ['отчет', 'hisobot'],
+  ].map((g) => g.map(norm))
+  const DOC = IDX.map((d) => ({ d, t: norm(d.t), s: norm(d.s + ' ' + d.e), b: norm(d.b + ' ' + d.ru), r: norm(RN[d.r].uz + ' ' + RN[d.r].ru) }))
+  // варианты слова: само слово и транслит (точные), синонимы группы (слабее)
+  function variants(tok) {
+    const v = new Map([[tok, 1]])
+    v.set(/[а-я]/.test(tok) ? cyr2lat(tok) : lat2cyr(tok), 1)
+    for (const g of SYN) {
+      if (g.some((w) => w.startsWith(tok) || (tok.length > 3 && tok.startsWith(w)))) g.forEach((w) => { if (!v.has(w)) v.set(w, 0.6) })
+    }
+    return [...v].filter(([x]) => x.length > 1)
+  }
+  const at = (field, v) => (' ' + field).includes(' ' + v)
+  function search(q) {
+    const n = norm(q)
+    if (n.length < 2) return { list: [], vars: [] }
+    const toks = n.split(' ').filter((t) => t.length > 1)
+    const full = toks.length > 1 ? variants(n).map(([w]) => w) : []
+    const tv = toks.map(variants)
+    const scored = []
+    for (const x of DOC) {
+      let score = 0, ok = 0
+      for (const vs of tv) {
+        let best = 0
+        for (const [v, k] of vs) {
+          if (at(x.t, v)) best = Math.max(best, 10 * k)
+          else if (at(x.s, v)) best = Math.max(best, 5 * k)
+          else if (at(x.b, v)) best = Math.max(best, 2 * k)
+          else if (at(x.r, v)) best = Math.max(best, 1 * k)
+        }
+        if (best) { ok++; score += best }
+      }
+      for (const v of full) if (v.includes(' ') && (x.t + ' ' + x.b).includes(v)) score += 8
+      if (ok) scored.push({ x, score: score + (ok === tv.length ? 100 : 0), all: ok === tv.length })
+    }
+    scored.sort((a, b) => b.score - a.score)
+    const allHit = scored.filter((s) => s.all)
+    return { list: (allHit.length ? allHit : scored).slice(0, 14), vars: [...new Set(tv.flat().map(([w]) => w).concat(full))], partial: !allHit.length }
+  }
+  const hl = (s, re) => re ? s.replace(new RegExp(re.source, 'giu'), '$1<mark>$2</mark>') : s
+  const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c])
+  function rx(vars) {
+    const parts = vars.filter((v) => v.length > 1).sort((a, b) => b.length - a.length).map((v) => [...v].map((c) => c.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join("[ʻʼ’‘`´']?").replace(/е/g, '[её]'))
+    return parts.length ? new RegExp('(^|[^\\p{L}\\p{N}])(' + parts.join('|') + ')', 'iu') : null
+  }
+  function snippet(text, re) {
+    if (!text) return ''
+    const m = re && text.match(re)
+    if (!m) return esc(text.slice(0, 110)) + (text.length > 110 ? '…' : '')
+    const i = m.index + m[1].length, a = Math.max(0, i - 45), b = Math.min(text.length, i + m[2].length + 70)
+    const s = text.slice(a, b)
+    return (a ? '…' : '') + hl(esc(s), re) + (b < text.length ? '…' : '')
+  }
+  const q = $('#q'), res = $('#res'), clr = $('#clr')
+  let cur = -1, items = []
+  function render() {
+    const v = q.value.trim()
+    clr.hidden = !v
+    if (norm(v).length < 2) { res.hidden = true; return }
+    const { list, vars, partial } = search(v)
+    const re = rx(vars)
+    items = list
+    cur = -1
+    if (!list.length) {
+      res.innerHTML = '<li class="empty">Topilmadi · Ничего не найдено. Boshqa so‘z bilan urinib ko‘ring: «baho», «ish haqi», «зарплата», «возврат».</li>'
+    } else {
+      res.innerHTML = (partial ? '<li class="hd">Aniq mos kelmadi, o‘xshashlari · Точного совпадения нет, похожие:</li>' : '') + list.map(({ x }, i) => {
+        const d = x.d, r = RN[d.r]
+        const body = d.b || d.ru
+        const sn = re && re.test(d.b) ? snippet(d.b, re) : re && re.test(d.ru) ? snippet(d.ru, re) : snippet(body, null)
+        const ti = hl(esc(d.t), re)
+        return `<li><a href="#/${d.r}/${d.c}" data-i="${i}"><span class="rt"><span class="rl">${esc(r.uz)} · ${esc(r.ru)}</span>${d.v ? '<span class="vb">▶ video</span>' : ''}</span><span class="ti">${ti}</span><span class="sn">${sn}</span></a></li>`
+      }).join('')
+    }
+    res.hidden = false
+  }
+  let tm
+  q.addEventListener('input', () => { clearTimeout(tm); tm = setTimeout(render, 70) })
+  q.addEventListener('focus', () => { if (q.value.trim()) render() })
+  q.addEventListener('keydown', (e) => {
+    const as = $$('a', res)
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+      e.preventDefault(); if (!as.length) return
+      cur = (cur + (e.key === 'ArrowDown' ? 1 : -1) + as.length) % as.length
+      as.forEach((a, i) => a.classList.toggle('on', i === cur)); as[cur].scrollIntoView({ block: 'nearest' })
+    } else if (e.key === 'Enter') { const a = as[Math.max(cur, 0)]; if (a) { location.hash = a.getAttribute('href'); closeRes() } }
+    else if (e.key === 'Escape') { closeRes(); q.blur() }
+  })
+  clr.addEventListener('click', () => { q.value = ''; render(); q.focus() })
+  res.addEventListener('click', (e) => { if (e.target.closest('a')) closeRes() })
+  document.addEventListener('click', (e) => { if (!e.target.closest('.sbox')) res.hidden = true })
+  function closeRes() { res.hidden = true; q.blur() }
+  $$('.pop button').forEach((b) => b.addEventListener('click', () => { q.value = b.dataset.q; render(); q.focus(); window.scrollTo({ top: 0 }) }))
+
+  // маршруты: #/роль/карточка[/v]
+  function route() {
+    const [, role, card, play] = (location.hash || '#/').split('/')
+    const page = role && $('#r-' + role)
+    $('#home').hidden = !!page
+    $$('.role').forEach((s) => { s.hidden = s !== page })
+    document.title = page ? `${RN[role].uz} · ${RN[role].ru} — ERP yo‘riqnoma` : 'Akademiya · ERP yo‘riqnoma'
+    if (!page) { window.scrollTo({ top: 0 }); return }
+    const el = card && $('#c-' + role + '-' + card)
+    if (el) {
+      requestAnimationFrame(() => {
+        el.scrollIntoView({ block: 'start' })
+        setTimeout(() => el.scrollIntoView({ block: 'start' }), 350)
+        el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash')
+        if (play === 'v') showVideo(el)
+      })
+    } else window.scrollTo({ top: 0 })
+  }
+  window.addEventListener('hashchange', route)
+  route()
+
+  // скриншот / видео
+  function showVideo(card, on = true) {
+    const m = $('.media', card); if (!m) return
+    const v = $('video', m); if (!v) return
+    $$('.seg button', m).forEach((b) => b.classList.toggle('on', (b.dataset.v === 'vid') === on))
+    const pi = $('.pane.img', m), pv = $('.pane.vid', m)
+    if (pi && pv) { pi.hidden = on; pv.hidden = !on }
+    if (on) { if (!v.src) v.src = v.dataset.src; v.play().catch(() => {}) } else v.pause()
+  }
+  document.addEventListener('click', (e) => {
+    const sb = e.target.closest('.seg button')
+    if (sb) { showVideo(sb.closest('.card'), sb.dataset.v === 'vid'); return }
+    const th = e.target.closest('.vthumb')
+    if (th) { e.preventDefault(); const h = th.getAttribute('href') + '/v'; if (location.hash === h) route(); else location.hash = h; return }
+    const z = e.target.closest('.zoom')
+    if (z) { const lb = $('#lb'), img = $('img', lb); img.src = z.dataset.full; lb.classList.toggle('ph', !!z.closest('.phone')); lb.hidden = false; document.body.style.overflow = 'hidden'; return }
+    const l = e.target.closest('.lnk')
+    if (l) {
+      const url = location.href.split('#')[0] + '#/' + l.dataset.a
+      ;(navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(() => toast('Havola nusxalandi · Ссылка скопирована'), () => { location.hash = '#/' + l.dataset.a })
+    }
+  })
+  $$('video[data-src]').forEach((v) => v.addEventListener('play', () => { if (!v.src) v.src = v.dataset.src }))
+  $$('.media > video[data-src]').forEach((v) => v.addEventListener('click', () => { if (!v.src) { v.src = v.dataset.src; v.play().catch(() => {}) } }))
+  const lb = $('#lb')
+  const closeLb = () => { lb.hidden = true; document.body.style.overflow = '' }
+  lb.addEventListener('click', (e) => { if (e.target === lb || e.target.closest('.x')) closeLb() })
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !lb.hidden) closeLb() })
+  function toast(t) { const d = document.createElement('div'); d.className = 'toast'; d.textContent = t; document.body.appendChild(d); setTimeout(() => d.remove(), 1800) }
+})()
+</script>
+</body>
+</html>

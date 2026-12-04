@@ -287,6 +287,14 @@ def slides(dept):
 
 # ------------------------------------------------------------------ главная
 
+def extra_btn(did):
+    # У Академии есть отдельный сайт по должностям: поиск, видео, карточки (папка akademiya/)
+    if did != "academy":
+        return ""
+    label = bi({"ru": "По должностям", "uz": "Lavozim bo'yicha"})
+    return f"""\n<a class="btn sm" href="akademiya/">{icon("grid")}{label}</a>"""
+
+
 def index(depts):
     from content.common import START
     cards = []
@@ -295,7 +303,7 @@ def index(depts):
         cards.append(f"""<article class="dept"><span class="ic">{icon(d.get("icon", "grid"))}</span><h3>{bi(d["title"])}</h3><p>{bi(d["lead"])}</p>
 <div class="chips">{chips}</div>
 <div class="btns"><a class="btn pri sm" href="guide/{d["id"]}.html">{icon("book")}{bi({"ru": "Инструкция", "uz": "Yo'riqnoma"})}</a>
-<a class="btn sm" href="slides/{d["id"]}.html?play=1">{icon("play")}{bi({"ru": "Видео", "uz": "Video"})}</a></div></article>""")
+<a class="btn sm" href="slides/{d["id"]}.html?play=1">{icon("play")}{bi({"ru": "Видео", "uz": "Video"})}</a>{extra_btn(d["id"])}</div></article>""")
     start = "".join(f"""<div class="c"><span class="num">{i + 1}</span><h3>{bi(s["title"])}</h3><p>{bi(s["text"])}</p>{open_btn(s.get("link"), label=s.get("link_label"))}</div>"""
                     for i, s in enumerate(START))
     return head(SITE["title"], 0) + topbar(0) + f"""
